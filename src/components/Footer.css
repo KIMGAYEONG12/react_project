@@ -1,0 +1,52 @@
+.footer {
+  padding: 40px 20px;
+  background-color: #fff;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+}
+
+.footer__title {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.footer__divider {
+  width: 60px;
+  height: 2px;
+  background-color: #d4af84;
+  margin: 20px auto;
+}
+
+.footer__text {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.footer__text--label {
+  margin-top: 25px;
+  font-weight: 500;
+  color: #333;
+}
+
+.footer__copyright {
+  font-size: 12px;
+  color: #999;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.footer__copyright-line {
+  margin-bottom: 8px;
+}
+
+.footer__copyright-note {
+  font-size: 11px;
+  color: #ccc;
+  margin-top: 12px;
+}

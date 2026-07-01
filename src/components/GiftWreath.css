@@ -1,0 +1,113 @@
+.gift-wreath {
+  padding: 40px 20px;
+  background-color: #fafafa;
+}
+
+.gift-wreath__title {
+  font-size: 18px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.gift-wreath__divider {
+  width: 60px;
+  height: 2px;
+  background-color: #d4af84;
+  margin: 0 auto 30px;
+}
+
+.gift-wreath__intro-text {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.8;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gift-wreath__section {
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+}
+
+.gift-wreath__section-header {
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.gift-wreath__section-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.gift-wreath__toggle-icon {
+  font-size: 18px;
+  color: #8ca569;
+}
+
+.gift-wreath__section-content {
+  padding: 15px;
+  font-size: 13px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.gift-wreath__list-item {
+  margin-bottom: 10px;
+  padding-left: 15px;
+}
+
+.gift-wreath__button {
+  width: 100%;
+  padding: 12px;
+  background-color: #8ca569;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.gift-wreath__image {
+  width: 60px;
+  height: 60px;
+  margin: 15px auto;
+  background-image: url("https://images.unsplash.com/photo-1590695214519-d8f5edd12b8f?w=100&h=100&fit=crop");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+.gift-wreath__center-bold {
+  margin-bottom: 10px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.gift-wreath__center {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.gift-wreath__faq-item {
+  margin-bottom: 15px;
+}
+
+.gift-wreath__faq-question {
+  font-weight: 500;
+  margin-bottom: 6px;
+}

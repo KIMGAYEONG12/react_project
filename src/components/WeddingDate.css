@@ -1,0 +1,86 @@
+.wedding-date {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.wedding-date__title {
+  font-size: 18px;
+  color: #999;
+  font-weight: 300;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.wedding-date__date {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.wedding-date__time {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.wedding-date__calendar {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.wedding-date__week-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.wedding-date__day {
+  padding: 8px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.wedding-date__day--highlight {
+  background-color: #8ca569;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.wedding-date__day--red {
+  color: #d9534f;
+}
+
+.wedding-date__countdown {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+}
+
+.wedding-date__countdown-item {
+  text-align: center;
+}
+
+.wedding-date__countdown-label {
+  font-size: 11px;
+  color: #999;
+  margin-top: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.wedding-date__remain {
+  font-size: 14px;
+  color: #8ca569;
+  margin-top: 15px;
+}
